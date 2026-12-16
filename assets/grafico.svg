@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="760" height="400" rx="24" fill="#170e02"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fef3c7">ARA 172 · Vendas sem Pressão</text>
+<text x="36" y="80" font-family="sans-serif" font-size="15" fill="#fbbf24">nota das respostas às objeções da demo (0–100)</text>
+<text x="36" y="132" font-family="sans-serif" font-size="16" fill="#fde68a">Objeção de preço</text>
+<rect x="260" y="112" width="400" height="26" rx="13" fill="#2b1d05"/>
+<rect x="260" y="112" width="328" height="26" rx="13" fill="#f59e0b"/>
+<text x="676" y="133" font-family="sans-serif" font-size="20" font-weight="bold" fill="#fffbeb">82</text>
+<text x="36" y="186" font-family="sans-serif" font-size="16" fill="#fde68a">Objeção de tempo</text>
+<rect x="260" y="166" width="400" height="26" rx="13" fill="#2b1d05"/>
+<rect x="260" y="166" width="0" height="26" rx="13" fill="#f59e0b"/>
+<text x="676" y="187" font-family="sans-serif" font-size="20" font-weight="bold" fill="#fffbeb">0</text>
+<text x="36" y="240" font-family="sans-serif" font-size="16" fill="#fde68a">Objeção de concorrência</text>
+<rect x="260" y="220" width="400" height="26" rx="13" fill="#2b1d05"/>
+<rect x="260" y="220" width="248" height="26" rx="13" fill="#f59e0b"/>
+<text x="676" y="241" font-family="sans-serif" font-size="20" font-weight="bold" fill="#fffbeb">62</text>
+<text x="36" y="294" font-family="sans-serif" font-size="16" fill="#fde68a">Objeção de confiança</text>
+<rect x="260" y="274" width="400" height="26" rx="13" fill="#2b1d05"/>
+<rect x="260" y="274" width="256" height="26" rx="13" fill="#f59e0b"/>
+<text x="676" y="295" font-family="sans-serif" font-size="20" font-weight="bold" fill="#fffbeb">64</text>
+<text x="36" y="348" font-family="sans-serif" font-size="16" fill="#fde68a">Nota média</text>
+<rect x="260" y="328" width="400" height="26" rx="13" fill="#2b1d05"/>
+<rect x="260" y="328" width="208" height="26" rx="13" fill="#fde68a"/>
+<text x="676" y="349" font-family="sans-serif" font-size="20" font-weight="bold" fill="#fffbeb">52</text>
+</svg>
