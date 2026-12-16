@@ -1,0 +1,42 @@
+{
+  "respostas": [
+    {
+      "objecao": "Achei caro, está fora do orçamento",
+      "resposta": "Entendo, faz sentido olhar o preço com calma. Posso perguntar: o que pesa mais, o valor total ou o retorno? Quem usa economiza cerca de 5 horas por semana. Posso te mostrar os números em 15 minutos, sem compromisso?"
+    },
+    {
+      "objecao": "Agora não tenho tempo para isso",
+      "resposta": "Só hoje consigo esse desconto, é a última chance, se não fechar vai perder!"
+    },
+    {
+      "objecao": "Já uso o fornecedor atual e funciona",
+      "resposta": "Faz sentido manter o que funciona. O que você mais valoriza nele hoje? Se um dia quiser comparar o resultado lado a lado, posso te mandar um teste gratuito."
+    },
+    {
+      "objecao": "E se não funcionar para a minha equipe?",
+      "resposta": "Boa pergunta — esse risco é real. Por isso o próximo passo é testar com duas pessoas por 7 dias e medir o resultado antes de decidir qualquer coisa."
+    }
+  ],
+  "funil": [
+    {
+      "etapa": "conversas",
+      "pessoas": 40,
+      "toques": 40
+    },
+    {
+      "etapa": "demonstrações",
+      "pessoas": 22,
+      "toques": 30
+    },
+    {
+      "etapa": "testes",
+      "pessoas": 12,
+      "toques": 18
+    },
+    {
+      "etapa": "clientes",
+      "pessoas": 7,
+      "toques": 8
+    }
+  ]
+}
